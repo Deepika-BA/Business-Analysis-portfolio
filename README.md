@@ -1,6 +1,5 @@
 # Business-Analysis-portfolio
 
-# Business Analysis Portfolio
 
 Hi! I'm Deepika, an MBA graduate in Business Analytics with 2.2 years of experience in IT Application Support at Capgemini.
 
